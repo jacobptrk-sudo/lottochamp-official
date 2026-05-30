@@ -1,6 +1,9 @@
 # lottochamp-official
 Lotto Champ is a digital lottery analysis software designed to help users make more structured and data-driven lottery number selections. The platform uses statistical modeling, historical draw analysis, and probability-based filtering to generate suggested number combinations for various international lottery games.
-Official Website: https://lottochamp.digital/
+
+Official Website:
+https://lottochamp.digital/
+
 What is Lotto Champ?
 
 Lotto Champ is an online lottery analysis software that claims to help users improve their lottery number selection using data analysis, probability modeling, and historical draw patterns.
